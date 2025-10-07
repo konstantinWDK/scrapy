@@ -1,0 +1,45 @@
+# Binarios compilados
+*.exe
+*.app
+*.dmg
+dist/
+build/
+compilado/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# API Keys y configuración sensible
+google_api_key.txt
+.gmb_config.enc
+.env
+
+# Archivos de datos generados
+data/
+*.json
+*.csv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Distribución
+*.egg-info/
+dist-*/
